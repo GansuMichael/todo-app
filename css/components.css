@@ -1,0 +1,165 @@
+/* ==========================================
+   To-Do List Application
+   Component Styles
+   ========================================== */
+/* ---------- Buttons ---------- */
+
+button {
+  padding: 12px 18px; border-radius: var(--radius); font-weight: 600; transition: var(--transition);
+}
+
+/* Primary Button */
+
+#addTaskBtn {
+  color: #ffffff; background: var(--primary-color);
+}
+
+#addTaskBtn:hover {
+  background: var(--primary-dark);
+}
+
+/* Filter Buttons */
+
+.filters button {
+  color: var(--text-color); background: #e5e7eb;
+}
+
+.filters button:hover {
+  color: #ffffff; background: var(--primary-color);
+}
+
+.filters button.active {
+  color: #ffffff; background: var(--primary-color);
+}
+
+/* ---------- Task Action Buttons ---------- */
+
+.complete-btn {
+  color: #ffffff; background: var(--secondary-color);
+}
+
+.complete-btn:hover {
+  opacity: 0.9;
+}
+
+.edit-btn {
+  color: #ffffff; background: var(--warning-color);
+}
+
+.edit-btn:hover {
+  opacity: 0.9;
+}
+
+.delete-btn {
+  color: #ffffff; background: var(--danger-color);
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
+
+/* ---------- Input Fields ---------- */
+
+input {
+  border: 1px solid var(--border-color); background: #ffffff; transition: var(--transition);
+}
+
+input:focus {
+  border-color: var(--primary-color); box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+/* ---------- Task Card ---------- */
+
+.task-item:hover {
+  transform: translateY(-2px);
+}
+
+/* ---------- Completed Task ---------- */
+
+.task-item.completed {
+  background: #f3f4f6;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through; color: var(--completed-color);
+}
+
+/* ---------- Task Status Badge ---------- */
+
+.status-badge {
+  display: inline-block; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: bold;
+}
+
+.status-pending {
+  color: #92400e; background: #fef3c7;
+}
+
+.status-completed {
+  color: #065f46; background: #d1fae5;
+}
+
+/* ---------- Checkbox ---------- */
+
+.task-checkbox {
+  width: 18px; height: 18px; cursor: pointer; accent-color: var(--secondary-color);
+}
+
+/* ---------- Notification ---------- */
+
+.notification {
+  position: fixed; top: 20px; right: 20px; z-index: 999; padding: 15px 20px; border-radius: var(--radius); color: #ffffff; background: var(--secondary-color); opacity: 0; box-shadow: var(--shadow); transition: var(--transition); pointer-events: none;
+}
+
+.notification.show {
+  opacity: 1; pointer-events: auto;
+}
+
+/* ---------- Empty State Icon ---------- */
+
+.empty-icon {
+  margin-bottom: 15px; font-size: 4rem; opacity: 0.5;
+}
+
+/* ---------- Statistics Cards ---------- */
+
+.stat-card {
+  transition: var(--transition);
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ---------- Loading Spinner ---------- */
+
+.spinner {
+  width: 35px; height: 35px; border: 4px solid #e5e7eb; border-top: 4px solid var(--primary-color); border-radius: 50%; margin: 20px auto; animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Disabled Button ---------- */
+
+button:disabled {
+  opacity: 0.6; cursor: not-allowed;
+}
+
+/* ---------- Small Badge ---------- */
+
+.badge {
+  display: inline-block; padding: 3px 8px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; color: #ffffff; background: var(--primary-color);
+}
+
+/* ---------- Divider ---------- */
+
+.divider {
+  width: 100%; height: 1px; margin: 20px 0; background: var(--border-color);
+}

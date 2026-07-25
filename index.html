@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and responsive To-Do List Application">
+    <meta name="keywords" content="To-Do List, Task Manager, JavaScript, HTML, CSS">
+    <meta name="author" content="GANSU Nigeria Limited">
+
+    <title>To-Do List Application</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>📝 To-Do List</h1>
+            <p>Stay organized. Stay productive.</p>
+        </header>
+
+        <!-- Add Task Section -->
+        <section class="task-form">
+
+            <input
+                type="text"
+                id="taskTitle"
+                placeholder="Enter a new task..."
+            >
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+        </section>
+
+        <!-- Search -->
+        <section class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search tasks..."
+            >
+
+        </section>
+
+        <!-- Filter Buttons -->
+        <section class="filters">
+
+            <button id="allBtn" class="active">
+                All
+            </button>
+
+            <button id="pendingBtn">
+                Pending
+            </button>
+
+            <button id="completedBtn">
+                Completed
+            </button>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <h3>Total</h3>
+                <span id="totalTasks">0</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <span id="completedTasks">0</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <span id="pendingTasks">0</span>
+            </div>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="task-list">
+
+            <ul id="taskList">
+
+                <!-- Tasks will appear here -->
+
+            </ul>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <p>
+                © 2026 GANSU Nigeria Limited | To-Do List Application
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- JavaScript -->
+
+<!-- ======================================
+     JavaScript Files
+====================================== -->
+
+
+<!-- Configuration -->
+<script src="js/config.js"></script>
+
+
+<!-- Core Services -->
+<script src="js/storage.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/validation.js"></script>
+
+
+<!-- Models -->
+<script src="js/models/taskModel.js"></script>
+
+
+<!-- UI Layer -->
+<script src="js/ui.js"></script>
+
+
+<!-- Feature Modules -->
+<script src="js/modules/addTask.js"></script>
+<script src="js/modules/viewTasks.js"></script>
+<script src="js/modules/completeTask.js"></script>
+<script src="js/modules/editTask.js"></script>
+<script src="js/modules/deleteTask.js"></script>
+<script src="js/modules/searchTasks.js"></script>
+<script src="js/modules/filterTasks.js"></script>
+<script src="js/modules/statistics.js"></script>
+
+
+<!-- Application Controller -->
+<script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+/* ==========================================
+   To-Do List Application
+   Responsive Styles
+   ========================================== */
+/* ---------- Large Tablets ---------- */
+
+@media (max-width: 992px) {
+  .container {
+    width: 95%; padding: 20px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .statistics {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 18px; margin: 20px auto;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-form input,
+  #addTaskBtn {
+    width: 100%;
+  }
+
+  .filters {
+    justify-content: center; gap: 8px;
+  }
+
+  .statistics {
+    grid-template-columns: 1fr;
+  }
+
+  .task-item {
+    flex-direction: column; align-items: flex-start; gap: 15px;
+  }
+
+  .task-actions {
+    flex-wrap: wrap; justify-content: flex-end; width: 100%;
+  }
+}
+
+/* ---------- Mobile Phones ---------- */
+
+@media (max-width: 576px) {
+  body {
+    font-size: 14px;
+  }
+
+  .container {
+    width: 100%; min-height: 100vh; padding: 15px; border-radius: 0; margin: 0; box-shadow: none;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+
+  .header p {
+    font-size: 0.9rem;
+  }
+
+  .search-box input,
+  .task-form input {
+    padding: 12px;
+  }
+
+  button {
+    padding: 12px; font-size: 0.95rem;
+  }
+
+  .filters {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+  }
+
+  .filters button {
+    width: 100%;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card span {
+    font-size: 1.5rem;
+  }
+
+  .task-item {
+    padding: 15px;
+  }
+
+  .task-title {
+    font-size: 1rem;
+  }
+
+  .task-date {
+    font-size: 0.8rem;
+  }
+
+  .task-actions {
+    justify-content: space-between;
+  }
+
+  .task-actions button {
+    flex: 1;
+  }
+
+  .notification {
+    top: 15px; right: 10px; left: 10px; width: auto;
+  }
+
+  .footer p {
+    font-size: 0.8rem;
+  }
+}
+
+/* ---------- Small Phones ---------- */
+
+@media (max-width: 400px) {
+  .header h1 {
+    font-size: 1.5rem;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .task-actions {
+    flex-direction: column;
+  }
+
+  .task-actions button {
+    width: 100%;
+  }
+
+  .stat-card span {
+    font-size: 1.3rem;
+  }
+}
+
+/* ---------- Landscape Phones ---------- */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .header {
+    margin-bottom: 15px;
+  }
+
+  .statistics {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .container {
+    margin: 10px auto;
+  }
+}

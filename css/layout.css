@@ -1,0 +1,123 @@
+/* ==========================================
+   To-Do List Application
+   Layout Styles
+   ========================================== */
+/* ---------- Main Container ---------- */
+
+.container {
+  width: 95%; max-width: 900px; padding: 25px; border-radius: var(--radius); margin: 40px auto; background: var(--surface-color); box-shadow: var(--shadow);
+}
+
+/* ---------- Header ---------- */
+
+.header {
+  margin-bottom: 30px; text-align: center;
+}
+
+.header h1 {
+  margin-bottom: 8px; font-size: 2.2rem; color: var(--primary-color);
+}
+
+.header p {
+  font-size: 1rem;
+}
+
+/* ---------- Task Form ---------- */
+
+.task-form {
+  display: flex; gap: 12px; margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1; padding: 14px; border: 1px solid var(--border-color); border-radius: var(--radius);
+}
+
+/* ---------- Search Section ---------- */
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 100%; padding: 14px; border: 1px solid var(--border-color); border-radius: var(--radius);
+}
+
+/* ---------- Filter Buttons ---------- */
+
+.filters {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 30px;
+}
+
+/* ---------- Statistics ---------- */
+
+.statistics {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 30px;
+}
+
+.stat-card {
+  padding: 20px; border-radius: var(--radius); text-align: center; background: var(--background-color); box-shadow: var(--shadow);
+}
+
+.stat-card h3 {
+  margin-bottom: 10px; font-size: 1rem;
+}
+
+.stat-card span {
+  display: block; font-size: 2rem; font-weight: bold; color: var(--primary-color);
+}
+
+/* ---------- Task List ---------- */
+
+.task-list {
+  margin-bottom: 30px;
+}
+
+#taskList {
+  display: flex; flex-direction: column; gap: 15px;
+}
+
+/* ---------- Individual Task ---------- */
+
+.task-item {
+  display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; border-radius: var(--radius); background: var(--background-color); box-shadow: var(--shadow); animation: fadeIn .3s ease;
+}
+
+.task-content {
+  flex: 1;
+}
+
+.task-title {
+  font-size: 1rem; font-weight: 600; word-break: break-word;
+}
+
+.task-date {
+  margin-top: 5px; font-size: 0.85rem; color: var(--text-light);
+}
+
+.task-actions {
+  display: flex; align-items: center; gap: 10px;
+}
+
+/* ---------- Empty State ---------- */
+
+.empty-state {
+  padding: 50px 20px; text-align: center; color: var(--text-light);
+}
+
+.empty-state h3 {
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  font-size: 0.95rem;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  padding-top: 20px; border-top: 1px solid var(--border-color); text-align: center;
+}
+
+.footer p {
+  font-size: 0.9rem;
+}
